@@ -1,3 +1,5 @@
+[Shared Portela agent guide](./agents-portela.md)
+
 # Repository Guidelines
 
 - Repo: https://github.com/openclaw/openclaw
